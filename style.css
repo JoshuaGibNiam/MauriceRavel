@@ -1,0 +1,229 @@
+html {
+    font-size: 16px;
+}
+body {
+    font-family: "Slabo 27px", serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    overflow-x: hidden;
+}
+
+/* header */
+header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #101010;
+    color: white;
+    height: 10vh;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+header img {
+    height: 4rem;
+    width: auto;
+    display: inline-block;
+    transition: transform 0.1s linear;
+}
+header img:hover {
+    transform: scale(1.15);
+    cursor: pointer;
+}
+
+header li+li::before {
+    content: "|";
+    margin: 2rem;
+    color: dimgrey;
+    font-weight: bold;
+}
+
+.menu li {
+    display: inline-block;
+    color: white;
+    margin: 0 1.2rem;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: transform 0.1s linear;
+    display: inline-block
+}
+.menu a:hover {
+    color: grey;
+    text-decoration: none;
+    transform: scale(1.25);
+}
+
+.logo a {
+    transition: transform 0.2s linear;
+    display: inline-block;
+}
+
+/* HERO */
+#Purpose {
+    background: url("https://dc79r36mj3c9w.cloudfront.net/prod/blog/20180611_195839_106098_maurice_ravel_mez.jpeg") no-repeat center / cover;
+    z-index: 0;
+    position: relative;
+    height: 30rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+#overlay {
+    position: absolute;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.2);
+    inset: 0;
+}
+
+#Purpose h1 {
+    color: white;
+    margin: 2rem;
+    z-index: 4;
+    letter-spacing: 0.2rem;
+    font-size: 3rem;
+    font-family: "Noto Serif", serif;
+    transition: all 0.5s linear;
+    display: block
+}
+#Purpose h2 {
+    color: white;
+    margin: 2rem;
+    z-index: 3;
+    letter-spacing: 0.1rem;
+    font-family: "Slabo 27px", serif;
+    transition: all 0.5s linear;
+    display: block;
+}
+/* Intro */
+#Introduction {
+    height:  auto;
+    width: 100%;
+    background-color: #000;
+    box-sizing: border-box;
+
+}
+#intro-first {
+    background-color: #000;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+    flex-wrap: nowrap;
+    height: 33.33%;
+    margin: 1.5rem;
+}
+#animated-image {
+    transform: translateX(-30vh);
+    transition: transform 1s ease-in-out;
+    width: 20%;
+    display: inline-block;
+}
+#animated-image img {
+    height: 80%;
+    width: auto;
+    margin: 1.5rem 1.5rem 0.8rem 1.5rem;
+
+    display: inline-block;
+
+}
+.slide-in {
+    transform: translateX(0) !important;
+}
+#animated-image p em {
+    font-family: "Slabo 27px", serif;
+    font-size: 0.9rem;
+    color: white;
+    margin: 0.8rem 1.5rem 1.5rem 1.5rem;
+}
+
+#intro-first blockquote {
+    color: white;
+    width: 40%;
+    font-family: "Slabo 27px", serif;
+    margin: 1.5rem;
+    display: inline-block;
+    font-size: 1.7rem;
+    opacity: 0.1;
+    transition: opacity 0.7s linear;
+
+}
+#intro-first hr {
+    height: 8rem;
+    color: #666;
+    display: inline-block;
+}
+
+#p-first, #p-second, #p-third, #p-fourth{
+    width: 35%;
+    height: 100%;
+    color: white;
+    font-family: "Slabo 27px", serif;
+    letter-spacing: 0.06rem;
+    line-height: 2;
+    display: inline-block;
+    margin: 1.5rem;
+    font-size: 1.15rem;
+    opacity: 0;
+    transition: opacity 1.2s linear;
+}
+
+#p-first a, #p-third a {
+    color: white;
+    font-style: italic;
+    transition: color 0.2s linear;
+}
+#p-first a:hover {
+    color: grey;
+}
+
+#intro-second {
+    background-color: #000;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin: 1.5rem;
+    height: 33.33%;
+    width: 100%;
+}
+#intro-second p, #intro-third p {
+
+}
+
+#intro-second img {
+    height: auto;
+    width: 25%;
+    transform: translateX(40vw);
+    transition: transform 0.5s ease-in-out;
+    margin: 1rem;
+    justify-self: flex-end;
+}
+
+#intro-third {
+    height: 33.33%;
+    width: 100%;
+    margin: 1.5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#intro-third hr {
+    height: 16rem;
+    color: #666;
+    margin: 1rem;
+    display: inline-block;
+}
+
+
+/*
